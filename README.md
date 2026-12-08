@@ -2,7 +2,7 @@
 
 A native Windows 10/11 wallpaper application. Set still images or looping local videos as your desktop wallpaper. Fast to open, simple to use, and cheap to run while gaming.
 
-![Rustwalls screenshot](docs/screenshot.png)
+<img width="900" height="900" alt="Industrial Gear R Logo" src="https://github.com/user-attachments/assets/f221c488-2eef-44ff-bcd1-c6f8df6375eb" />
 
 ## Features
 

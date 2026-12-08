@@ -170,6 +170,3 @@ Output: `target/release/rustwalls.exe` (~455 KB, statically linked, no external 
 
 MIT — see [LICENSE](LICENSE) for details.
 
-## Acknowledgments
-
-Inspired by [Lively Wallpaper](https://github.com/lively-community/lively). Built with raw Win32 FFI, Media Foundation, Direct3D 11, and GDI+ — no external crates beyond `std`.
